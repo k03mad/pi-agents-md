@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.3]
+
+### Changed
+
+- Pi now loads the bundled instructions from `global/AGENTS.md`, separate from this repository’s development rules.
+
 ## [0.1.2]
 
 ### Changed

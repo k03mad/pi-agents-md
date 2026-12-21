@@ -4,7 +4,7 @@ import path from 'node:path';
 import type {ExtensionAPI} from '@earendil-works/pi-coding-agent';
 
 export default async function agents(pi: ExtensionAPI): Promise<void> {
-  const file = path.join(import.meta.dirname, 'AGENTS.md');
+  const file = path.join(import.meta.dirname, 'global', 'AGENTS.md');
   const content = await readFile(file, 'utf8');
 
   pi.on('before_agent_start', ({systemPromptOptions}) => {

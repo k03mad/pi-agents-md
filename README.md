@@ -17,7 +17,7 @@ pi install npm:@k03mad/pi-agents-md
 
 ## How it works
 
-The extension loads the bundled [AGENTS.md](./AGENTS.md) before your global and project-specific instructions.
+The extension loads the bundled [AGENTS.md](./global/AGENTS.md) before your global and project-specific instructions.
 
 - Keep machine-specific instructions in `~/.pi/agent/AGENTS.md`.
 - Keep project-specific instructions in each project’s `AGENTS.md`.
