@@ -17,7 +17,6 @@
   },
   "files": [
     "app",
-    "global/AGENTS.md",
     "CHANGELOG.md"
   ],
   "type": "module",
