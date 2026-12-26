@@ -17,8 +17,10 @@ test('prepends the bundled instructions without replacing project context on eac
   assert.ok(content.trim());
   const project = {path: 'AGENTS.md', content: 'Local instructions'};
 
-  for (const existing of [[], [project]]) {
-    const contextFiles = [...existing];
+  const global = {path: '/home/user/AGENTS.md', content: 'Global instructions'};
+
+  for (const existing of [[], [project], [global, project]]) {
+    const contextFiles = structuredClone(existing);
     start({systemPromptOptions: {contextFiles}});
     assert.deepEqual(contextFiles, [{path: file, content}, ...existing]);
   }
