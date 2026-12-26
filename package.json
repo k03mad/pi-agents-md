@@ -16,7 +16,7 @@
     "url": "git+https://github.com/k03mad/pi-agents-md.git"
   },
   "files": [
-    "index.ts",
+    "app",
     "global/AGENTS.md",
     "CHANGELOG.md"
   ],
@@ -46,7 +46,7 @@
   },
   "pi": {
     "extensions": [
-      "./index.ts"
+      "./app/index.ts"
     ]
   }
 }
